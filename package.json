@@ -4,17 +4,17 @@
     "main": "index.js",
     "type": "module",
     "scripts": {
-        "fetch": "node fetch-kmb.js",
-        "chart": "node chart-kmb.js"
+        "fetch-and-chart": "npm run fetch-data && npm run chart-data",
+        "fetch-data": "SYMBOL=KMB node fetch-data.js",
+        "chart-data": "SYMBOL=KMB node chart-data.js"
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "description": "",
     "dependencies": {
-        "chartjs-node-canvas": "^5.0.0",
         "csv-parse": "^6.1.0",
-        "csv-stringify": "^6.6.0",
+        "jsdom": "^27.4.0",
         "node-fetch": "^3.3.2"
     }
 }
